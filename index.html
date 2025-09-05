@@ -1,0 +1,246 @@
+<!-- File: plantilla_clasica_index.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>La Casa del Pollo - Frito y Crujiente</title>
+  <style>
+    :root{--bg:#fff6ef;--accent:#d9534f;--muted:#6b6b6b;--card:#fff}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, sans-serif;margin:0;background:linear-gradient(180deg,var(--bg),#fff);color:#222}
+    header{display:flex;align-items:center;justify-content:space-between;padding:28px 6%;}
+    .logo{display:flex;gap:12px;align-items:center}
+    .logo img{width:68px;height:68px;border-radius:12px;object-fit:cover;box-shadow:0 6px 18px rgba(0,0,0,.08)}
+    h1{font-size:1.6rem;margin:0}
+    nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;padding:40px 6%;align-items:center}
+    .hero .copy h2{font-size:2.1rem;margin:0 0 8px}
+    .hero .copy p{color:var(--muted);line-height:1.6}
+    .btn{display:inline-block;margin-top:16px;background:var(--accent);color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700}
+    .card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.06)}
+    .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+    footer{padding:24px 6%;color:var(--muted);font-size:.95rem}
+    @media(max-width:880px){.hero{grid-template-columns:1fr;}.gallery img{height:140px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.yT-_EejVCW-_j0u35IeNSQHaEm?r=0&cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="logo pollo">
+      <div>
+        <h1>La Casa del Pollo</h1>
+        <div style="font-size:.9rem;color:var(--muted)">Pollo frito — Crujiente todos los días</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#menu">Menú</a>
+      <a href="#promo">Promos</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="copy">
+      <h2>El mejor pollo frito de la cuadra</h2>
+      <p>Marinado 24 horas, empanizado secreto y frito a la perfección. Entregas rápidas y porciones que compensan el antojo.</p>
+      <a class="btn" href="#menu">Ver Menú</a>
+      <div class="card" style="margin-top:18px">
+        <strong>Pedido por WhatsApp:</strong>
+        <div style="margin-top:8px;color:var(--muted)">+57 300 000 0000 — Envios en menos de 40 min</div>
+      </div>
+    </div>
+
+    <aside class="card">
+      <div style="font-weight:800;font-size:1.05rem;margin-bottom:8px">Ofertas de hoy</div>
+      <div class="gallery">
+        <img src="https://manfaatcara.com/wp-content/uploads/2021/08/fried-chicken-1-830x623.jpg" alt="pollo 1">
+        <img src="https://i0.wp.com/chocale.cl/wp-content/uploads/2022/07/dia-mundial-del-pollo-frito.jpg?resize=800%2C500&ssl=1" alt="pollo 2">
+      </div>
+      <div style="margin-top:10px;color:var(--muted)">Combo familiar: 8 piezas + 2 guarniciones — $35.000</div>
+    </aside>
+  </section>
+
+  <main style="padding:30px 6%;">
+    <section id="menu">
+      <h3>Menú destacado</h3>
+      <ul style="list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px">
+        <li style="background:#fff;padding:14px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.04)"><strong>Pollo clásico</strong><div style="color:var(--muted)">2 piezas + papas</div></li>
+        <li style="background:#fff;padding:14px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.04)"><strong>Combo picante</strong><div style="color:var(--muted)">4 piezas + salsa especial</div></li>
+        <li style="background:#fff;padding:14px;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,.04)"><strong>Pack familiar</strong><div style="color:var(--muted)">8 piezas + 3 guarniciones</div></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="contact">
+    © La Casa del Pollo — Calle Sabor 123 — Tel: +57 300 000 0000
+  </footer>
+</body>
+</html>
+
+
+<!-- File: plantilla_vibrante_index.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pollo Boom! - Calle Crujiente</title>
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#ffb703;--accent2:#fb5607}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, sans-serif;background:var(--bg);color:#fff}
+    header{padding:18px 6%;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .brand img{width:58px;height:58px;border-radius:10px;object-fit:cover}
+    .cta{background:linear-gradient(90deg,var(--accent),var(--accent2));padding:10px 14px;border-radius:12px;color:#101010;font-weight:800;text-decoration:none}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:28px 6%}
+    .promo{padding:20px;border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,.01));backdrop-filter:blur(6px)}
+    .promo h2{margin:0 0 8px}
+    .cards{display:flex;flex-direction:column;gap:10px}
+    .big-img{border-radius:16px;overflow:hidden}
+    .big-img img{width:100%;height:100%;object-fit:cover}
+    .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0 6% 56px}
+    .menu-item{background:var(--card);padding:12px;border-radius:12px;text-align:center}
+    footer{padding:20px 6%;text-align:center;color:#cfcfcf}
+    @media(max-width:900px){.grid{grid-template-columns:1fr}.menu-grid{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="https://manfaatcara.com/wp-content/uploads/2021/08/fried-chicken-1-830x623.jpg" alt="pollo">
+      <div>
+        <div style="font-weight:900;font-size:1.2rem">Pollo Boom!</div>
+        <div style="font-size:.85rem;color:#a6a6a6">Sabor que explota</div>
+      </div>
+    </div>
+    <a class="cta" href="#pedir">Pedir ahora</a>
+  </header>
+
+  <section class="grid">
+    <div class="promo">
+      <h2>Ofertas imperdibles</h2>
+      <p style="color:#d1d1d1">Miércoles de 2x1 en alitas y papas grandes. Solo por pedidos en línea.</p>
+      <div class="cards" style="margin-top:14px">
+        <div class="card" style="display:flex;gap:12px;align-items:center">
+          <div style="flex:1">
+            <strong>Combo Boom</strong>
+            <div style="color:#bfbfbf">6 piezas + 2 bebidas</div>
+          </div>
+          <div style="font-weight:800">$28.000</div>
+        </div>
+        <div class="card" style="display:flex;gap:12px;align-items:center">
+          <div style="flex:1">
+            <strong>Alitas Picantes</strong>
+            <div style="color:#bfbfbf">8 unidades</div>
+          </div>
+          <div style="font-weight:800">$16.000</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="big-img">
+      <img src="https://i0.wp.com/chocale.cl/wp-content/uploads/2022/07/dia-mundial-del-pollo-frito.jpg?resize=800%2C500&ssl=1" alt="pollo festival">
+    </div>
+  </section>
+
+  <section style="margin-top:8px">
+    <div class="menu-grid">
+      <div class="menu-item">Pollo Clásico<br><small style="color:#bfbfbf">2 piezas</small></div>
+      <div class="menu-item">Alitas<br><small style="color:#bfbfbf">8 unidades</small></div>
+      <div class="menu-item">Papas<br><small style="color:#bfbfbf">Grande</small></div>
+    </div>
+  </section>
+
+  <footer>
+    Pollo Boom! • Calle Crujiente 45 • Entregas 4:00pm - 11:00pm
+  </footer>
+</body>
+</html>
+
+
+<!-- File: plantilla_exotica_moto_index.html -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pollo Veloz — Delivery Extremo</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, sans-serif;background:linear-gradient(120deg,#fff8f0,#fff3f6);color:#161616}
+    .wrap{padding:28px}@media(max-width:900px){.wrap{padding:18px}}
+    .hero{position:relative;display:flex;align-items:center;gap:20px}
+    .badge{background:#ffefd5;padding:10px 14px;border-radius:12px;font-weight:800}
+    h1{margin:0;font-size:2rem}
+    p.lead{color:#5a5a5a}
+    .moto-plate{position:relative;width:360px;height:240px;border-radius:18px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.12)}
+    .moto-plate img{width:100%;height:100%;object-fit:cover}
+    /* overlay: dibujar una moto SVG y colocar la imagen del pollo sobre el asiento */
+    .moto-svg{position:absolute;left:60px;bottom:18px;width:240px;height:140px;pointer-events:none}
+    .slogan{margin-top:18px;display:flex;flex-direction:column;gap:8px}
+    .slogan .bubble{background:linear-gradient(90deg,#ffefd5,#ffdcdc);padding:12px;border-radius:12px;font-weight:700}
+    .actions{margin-top:12px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:800}
+    .btn-primary{background:#ff6b6b;color:white}
+    .btn-ghost{border:2px dashed #ff6b6b;padding:8px 12px}
+    footer{margin-top:36px;color:#6b6b6b}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header style="display:flex;align-items:center;justify-content:space-between">
+      <div style="display:flex;align-items:center;gap:12px">
+        <div class="badge">Pollo Veloz</div>
+        <div style="font-weight:800">Delivery Extremo</div>
+      </div>
+      <div style="font-weight:700;color:#a14a3a">En 30 min o menos</div>
+    </header>
+
+    <section class="hero" style="margin-top:18px">
+      <div style="flex:1">
+        <h1>¿Listo para correr por sabor?</h1>
+        <p class="lead">Pollo marinado con especias exóticas, rebozado con crocancia que hace eco en la calle. Entregas en moto por pilotos entrenados en sabor.</p>
+
+        <div class="slogan">
+          <div class="bubble">"Pollo que no espera semáforos"</div>
+          <div class="bubble">"Sabor que acelera tu día"</div>
+          <div class="bubble">"Crujiente al primer abrazo"</div>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="#pedir">Pedir Pollo Veloz</a>
+          <a class="btn btn-ghost" href="#menu">Ver Menú</a>
+        </div>
+      </div>
+
+      <div class="moto-plate">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.yT-_EejVCW-_j0u35IeNSQHaEm?r=0&cb=ucfimgc2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="pollo en moto fondo">
+        <!-- Moto SVG superpuesta -->
+        <svg class="moto-svg" viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+          <g transform="scale(1.3)">
+            <path d="M10 60 q20 -20 40 0" fill="#ff6b6b" opacity=".05"/>
+            <circle cx="30" cy="70" r="18" fill="#161616"/>
+            <circle cx="110" cy="70" r="18" fill="#161616"/>
+            <rect x="28" y="44" width="90" height="10" rx="6" fill="#fff3f1" opacity=".9"/>
+            <path d="M50 34 q30 -24 60 0" stroke="#ff6b6b" stroke-width="3" fill="none"/>
+            <path d="M60 50 q10 -8 30 -6" stroke="#a14a3a" stroke-width="2" fill="none"/>
+            <!-- asiento donde 'se sienta' el pollo: dejamos transparente para que la foto parezca sobre la moto -->
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section style="margin-top:22px;background:#fff;padding:14px;border-radius:12px;max-width:880px">
+      <strong style="display:block">Mensaje especial del día:</strong>
+      <p style="margin:8px 0;color:#5a5a5a">"Si la vida te da hambre, pide Pollo Veloz: lo traemos en moto, caliente y con actitud."</p>
+    </section>
+
+    <footer>
+      Pollo Veloz • Moto Delivery • Contacto: +57 300 000 0000
+    </footer>
+  </div>
+</body>
+</html>
